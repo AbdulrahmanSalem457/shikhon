@@ -1,0 +1,33 @@
+name: Supabase API Health Check
+
+on:
+  schedule:
+    # Runs every 3 days at 10:00 UTC to verify Supabase API & DB availability
+    - cron: '0 10 */3 * *'
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  health-check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check Supabase Products REST Endpoint
+        env:
+          SUPABASE_URL: https://ugmtruurtlyieptuzhar.supabase.co
+          SUPABASE_ANON_KEY: sb_publishable_xSR0yiIJFDYy47qtibxLNA_EQlfuLdv
+        run: |
+          HTTP_STATUS=$(curl -sS -o /tmp/response.json -w "%{http_code}" \
+            "${SUPABASE_URL}/rest/v1/products?select=id&limit=1" \
+            -H "apikey: ${SUPABASE_ANON_KEY}" \
+            -H "Authorization: Bearer ${SUPABASE_ANON_KEY}")
+
+          echo "Supabase REST API HTTP Status: ${HTTP_STATUS}"
+
+          if [ "${HTTP_STATUS}" -ne 200 ]; then
+            echo "Health check failed! Response body:"
+            cat /tmp/response.json
+            exit 1
+          fi
+
+          echo "Supabase API and database are healthy."
