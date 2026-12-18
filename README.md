@@ -11,9 +11,26 @@
 
 *Engineered with Apple visionOS / iOS 26 Liquid Glass Aesthetic, React, Vite, Electron, Supabase Serverless Cloud, and OpenAPI 3.0*
 
+<br/>
+
+[![Live Website](https://img.shields.io/badge/🌐_Live_Website-Shikhon_Showcase-EA580C?style=for-the-badge)](https://abdulrahmansalem457.github.io/shikhon/)
+[![Swagger UI](https://img.shields.io/badge/📑_Swagger_UI-API_Docs-16A34A?style=for-the-badge)](https://abdulrahmansalem457.github.io/shikhon/swagger/)
+[![GitHub Actions](https://img.shields.io/badge/⚙️_CI%2FCD-Deployments-0F172A?style=for-the-badge)](https://github.com/AbdulrahmanSalem457/shikhon/actions)
+
 ---
 
 </div>
+
+## 🔗 Live Links
+
+| Resource | Link |
+| :--- | :--- |
+| 🌐 **Web Showcase (Live Site)** | https://abdulrahmansalem457.github.io/shikhon/ |
+| 📑 **Swagger UI (Interactive API Docs)** | https://abdulrahmansalem457.github.io/shikhon/swagger/ |
+| 📄 **OpenAPI 3.0 Spec (`swagger.json`)** | https://abdulrahmansalem457.github.io/shikhon/swagger/swagger.json |
+| ⚙️ **GitHub Actions (Deployments & Health Check)** | https://github.com/AbdulrahmanSalem457/shikhon/actions |
+
+---
 
 ## 🌟 Executive Architecture Overview
 
