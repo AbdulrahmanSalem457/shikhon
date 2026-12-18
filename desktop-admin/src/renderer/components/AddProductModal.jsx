@@ -354,7 +354,7 @@ export const AddProductModal = ({ isOpen, onClose, onProductAdded, isDemo }) => 
                 min="0"
                 value={price}
                 onChange={(e) => setPrice(e.target.value)}
-                placeholder="199.99"
+                placeholder="1500"
                 className="w-full px-3.5 py-2.5 rounded-xl bg-[#F8FAFC] dark:bg-[#090D16] border border-slate-300 dark:border-[#1E293B] text-xs text-[#0F172A] dark:text-[#F8FAFC] focus:border-[#F97316] dark:focus:border-[#FB923C] focus:bg-white dark:focus:bg-[#090D16] focus:outline-none transition-all"
               />
             </div>

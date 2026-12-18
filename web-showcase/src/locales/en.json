@@ -53,6 +53,7 @@
     "partNumber": "OEM Part Number",
     "status": "Availability",
     "price": "Estimated Price",
+    "currency": "EGP",
     "orderViaWhatsapp": "Instant WhatsApp Order",
     "callStore": "Call Sales Representative",
     "copyPartNumber": "Copy Part Number",

@@ -134,7 +134,7 @@ export const ProductModal = ({ product, isOpen, onClose }) => {
                   <div className="mt-4 flex items-baseline gap-2">
                     <span className="text-xs text-[#64748B] dark:text-[#94A3B8] font-medium">{t('modal.price')}:</span>
                     <span className="text-2xl font-black text-[#0F172A] dark:text-[#F8FAFC]">
-                      ${product.price}
+                      {product.price} <span className="text-base font-bold text-[#F97316]">{t('modal.currency')}</span>
                     </span>
                   </div>
                 )}

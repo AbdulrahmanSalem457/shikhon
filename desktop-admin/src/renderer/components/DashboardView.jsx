@@ -289,7 +289,7 @@ export const DashboardView = () => {
                   </p>
                   {product.price && (
                     <div className="mt-2 text-sm font-black text-[#0F172A] dark:text-[#F8FAFC]">
-                      ${product.price}
+                      {product.price} <span className="text-xs font-bold text-[#F97316]">{t('table.currency')}</span>
                     </div>
                   )}
                 </div>
@@ -358,7 +358,7 @@ export const DashboardView = () => {
                       {product.part_number || '—'}
                     </td>
                     <td className="p-4 font-bold text-[#0F172A] dark:text-[#F8FAFC]">
-                      {product.price ? `$${product.price}` : '—'}
+                      {product.price ? `${product.price} ${t('table.currency')}` : '—'}
                     </td>
                     <td className="p-4 text-end">
                       <div className="inline-flex items-center gap-1.5">
